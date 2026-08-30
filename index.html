@@ -11,21 +11,52 @@
   <link rel="apple-touch-icon" href="icon.png">
   <!-- Place favicon.ico in the root directory -->
 
-  <link rel="stylesheet" href="css/normalize.css">
   <link rel="stylesheet" href="css/main.css">
 
   <meta name="theme-color" content="#fafafa">
+  
+  <link href="https://fonts.googleapis.com/css?family=Quicksand:400,700|Yeseva+One" rel="stylesheet">
 </head>
 
-<body>
+<body class="page-home">
   <!--[if IE]>
     <p class="browserupgrade">You are using an <strong>outdated</strong> browser. Please <a href="https://browsehappy.com/">upgrade your browser</a> to improve your experience and security.</p>
   <![endif]-->
 
   <!-- Add your site or application content here -->
-  <h1>Sam Gilbert</h1>
-  <p>Hi! This is my site... at least for now.</p>
+  <div class="left">
+    <header>
+      <h1>Sam Gilbert</h1>
+      <nav>
+        <div class="container">
+          <ul id="nav-main">
+            <li>
+              <a href="/">Home</a>
+            </li>
+            <li>
+              <a href="/">Portfolio</a>
+            </li>
+            <li>
+              <a href="/">About Me</a>
+            </li>
+          </ul>
+          <a href="/" id="nav-contact">Talk To Me</a>
+        </div>
+      </nav>
+    </header>
+    <main class="main-home">
+        <h1>Hello! My name is <strong>Sam Gilbert</strong>, and I like</h1>
+        <h2>Digital design <span>&amp;</span> development.</h2>
+        <a class="btn btn-green" href="/">Want to see my résumé?</a>
+    </main>
+  </div>
+  <div class="right">
+    <section class="home-portfolio-item">
+      <div class="portfolio-01"></div>
+    </section>
+  </div>
   <script src="js/vendor/modernizr-3.7.1.min.js"></script>
+  <script src="js/vendor/rellax.min.js"></script>
   <script src="https://code.jquery.com/jquery-3.3.1.min.js" integrity="sha256-FgpCb/KJQlLNfOu91ta32o/NMZxltwRo8QtmkMRdAu8=" crossorigin="anonymous"></script>
   <script>window.jQuery || document.write('<script src="js/vendor/jquery-3.3.1.min.js"><\/script>')</script>
   <script src="js/plugins.js"></script>

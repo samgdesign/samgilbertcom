@@ -1,0 +1,122 @@
+nav {
+  background-color: rgba(0,0,0,.08);
+  width: 100%;
+  display: flex;
+  position: absolute;
+  ul {
+    float: left;
+    margin: 0;
+    padding: 0;
+    li {
+      display: inline-block;
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      a {
+        padding: 20px;
+        display: block;
+        font-weight: 700;
+        color: var(--color-white);
+        text-decoration: none;
+        &::after {
+          content: "\00a0 \00a0 \00a0 \00a0 \00a0 \00a0 \00a0 \00a0 \00a0 /";
+        }
+      }
+      &:last-child {
+        a {
+          &::after {
+            display: none;
+            content: "";
+          }
+        }
+      }
+    }
+  }
+  a#nav-contact {
+    display: block;
+    padding: 20px;
+    background-color: #e2fe90;
+    float: right;
+    color: var(--color-grey);
+    text-decoration: none;
+    font-weight: 700;
+  }
+}
+.container {
+  width: 1240px;
+  padding-left: 20px;
+  padding-right: 20px;
+  margin: 0 auto;
+  display: block;
+}
+.page-home {
+  background-color: #778da5;
+  color: #fff;
+  height: 100vh;
+  width: 100vw;
+  display: flex;
+  .left {
+    width: 60%;
+    display: block;
+    float: left;
+    z-index: 2;
+    position: relative;
+    header {
+      width: 100%;
+      display: flex;
+    }
+    main {
+      position: relative;
+      align-items: left;
+      height: 100%;
+      width: 100%;
+      display: flex;
+      justify-content: center;
+      flex-direction: column;
+      .content {
+        width: 100%;
+        display: block;
+      }
+      h1 {
+        font-weight: 400;
+        font-size: 20px;
+        line-height: 24px;
+        display: block;
+        border-bottom: 2px solid var(--color-green-light); 
+        padding: 0 0 10px 0;
+        margin: 0;
+        width: 100%;
+        strong {
+          font-weight: 700;
+          &::before {
+            content: "\A";
+            white-space: pre;
+          }
+        }
+      }
+      h2 {
+        font-size: 60px;
+        line-height: 100%;
+        font-weight: 400;
+        padding: 46px 0 0 0;
+        margin: 0;
+        width: 100%;
+        span {
+          font-family: 'Yeseva One', cursive;
+          &::before {
+            content: "\A";
+            white-space: pre;
+          }
+        }
+      }
+    }
+  }
+  .right {
+    width: 40%;
+    display: block;
+    float: left;
+    position: relative;
+  }
+  section {
+  }
+}
